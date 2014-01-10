@@ -1,6 +1,6 @@
 ## Syntax aides
 
-* [SublimeTableEditor] makes table editing a much more pleasant experience.
+* [SublimeTableEditor] makes table editing a much more pleasant experience. Several table formats are supported.
 * [TypeWriter] provides a typewriter like writing environment. Excerpt from its homepage:
 
 > __Typewriter Typing__ disables your cursor keys and all bindings that move the cursor and/or select text, leaving you only with letters, numbers, symbols, <kbd>Backspace</kbd>, <kbd>Delete</kbd> and <kbd>Enter</kbd>.
@@ -11,7 +11,7 @@ Although MarkdownEditing does include previewing functionality there are many wa
 
 ### OS agnostic
 
-* [OmniMarkupPreviewer] opens up a browser window with a preview of the formatted document. Custom CSS can be used by modifying [here](https://github.com/timonwong/OmniMarkupPreviewer/tree/master/public).
+* [OmniMarkupPreviewer] opens up a browser window with a preview of the formatted document. Custom CSS can be used by modifying [here](https://github.com/timonwong/OmniMarkupPreviewer/tree/master/public). As you continue to edit markdown file, browser tab will automatically update. It doesn't require saving the file.
 
 ### Mac OS X
 
@@ -20,7 +20,7 @@ Although MarkdownEditing does include previewing functionality there are many wa
 [Marked]: “Pick your favorite editor: Marked's flexible Markdown preview will show you the final output of your document as you work, and its writing tools make your life easier from concept to publish.”
 
 * The [Marked Bonus Pack] includes a build system for [Marked].
-* [sublime-text-2-marked] package avoids using build (and therefore avoids stealing ctrl-B on Windows).
+* [sublime-text-2-marked] package avoids using build (and therefore avoids stealing <kbd>Ctrl</kbd> <kbd>B</kbd> on Windows).
 
 
 [Marked]: http://markedapp.com/

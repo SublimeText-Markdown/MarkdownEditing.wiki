@@ -1,3 +1,7 @@
+# Complementary Packages
+
+MarkdownEditing plays well with others. Below are multiple Sublime Text packages and apps which work well in tandem with MarkdownEditing.
+
 ## Syntax aides
 
 * [SublimeTableEditor] makes table editing a much more pleasant experience. Several table formats are supported.
@@ -7,7 +11,7 @@
 
 ## Previewers
 
-Although MarkdownEditing does include previewing functionality there are many ways of including this in Sublime Text.
+Although MarkdownEditing doesn't include previewing functionality there are many ways of including this in Sublime Text.
 
 ### OS agnostic
 

@@ -8,17 +8,17 @@
 
 MarkdownEditing plays well with others. Below are multiple Sublime Text packages and apps which work well in tandem with MarkdownEditing.
 
-* Markdown files usually contains URLs. If you want to open URLs under the cursor with a keybinding, you may want to install [OpenUrl][] plugin. It will work on local files, too.
+* [OpenUrl][]: Markdown files usually contains URLs. If you want to open URLs under the cursor with a keybinding, you may want to install OpenUrl plugin. It will work on local files, too.
 
-* [TypeWriter] provides a typewriter like writing environment. Excerpt from its homepage:
+* [TypeWriter][]: TypeWriter provides a typewriter like writing environment. Excerpt from its homepage:
 
     > __Typewriter Typing__ disables your cursor keys and all bindings that move the cursor and/or select text, leaving you only with letters, numbers, symbols, <kbd>Backspace</kbd>, <kbd>Delete</kbd> and <kbd>Enter</kbd>.
 
-* If you install [FullScreenStatus][] plugin, MarkdownEditing will provide an extra functionality for Distraction Free mode. When you switch to Distraction Free mode, your current line will always be vertically centered as you edit. You can enable this functionality for normal mode, too, via settings.
+* [FullScreenStatus][]: If you install FullScreenStatus plugin, MarkdownEditing will provide an extra functionality for Distraction Free mode. When you switch to Distraction Free mode, your current line will always be vertically centered as you edit. You can enable this functionality for normal mode, too, via settings.
 
 ## Syntax aides
 
-* [SublimeTableEditor] makes table editing a much more pleasant experience. Several table formats are supported.
+* [SublimeTableEditor]: Makes table editing a much more pleasant experience. Several table formats are supported.
 
 ## Previewers
 
@@ -26,7 +26,7 @@ Although MarkdownEditing doesn't include previewing functionality there are many
 
 ### OS agnostic
 
-* [OmniMarkupPreviewer] opens up a browser window with a preview of the formatted document. Custom CSS can be used by modifying [here](https://github.com/timonwong/OmniMarkupPreviewer/tree/master/public). As you continue to edit markdown file, browser tab will automatically update. It doesn't require saving the file.
+* [OmniMarkupPreviewer]: Opens up a browser window with a preview of the formatted document. Custom CSS can be used by modifying [here](https://github.com/timonwong/OmniMarkupPreviewer/tree/master/public). As you continue to edit markdown file, browser tab will automatically update. It doesn't require saving the file.
 
 ### Mac OS X
 

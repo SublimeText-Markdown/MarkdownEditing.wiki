@@ -1,3 +1,3 @@
-Welcome to the MarkdownEditing wiki!
+Welcome to the MarkdownEditing wiki! Below is the list of pages:
 
-[Packages that work well with MarkdownEditing.](/SublimeText-Markdown/MarkdownEditing/wiki/Tips)
+* [Tips](/SublimeText-Markdown/MarkdownEditing/wiki/Tips)

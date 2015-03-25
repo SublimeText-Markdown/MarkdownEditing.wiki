@@ -37,7 +37,13 @@ Although MarkdownEditing doesn't include previewing functionality there are many
 * The [Marked Bonus Pack] includes a build system for [Marked].
 * [sublime-text-2-marked] package avoids using build (and therefore avoids stealing <kbd>Ctrl</kbd> <kbd>B</kbd> on Windows).
 
+### Windows
 
+#### MarkdownBuddy
+
+In the flavor of Marked, but for windows, [Markdown Buddy] is an overlay that you point at a file, and it will show you the formatting of your document as you work.
+
+[Markdown Buddy]: http://thinkshui.net/software/markdownbuddy/
 [Marked]: http://markedapp.com/
 [Marked Bonus Pack]: http://support.markedapp.com/kb/how-to-tips-and-tricks/marked-bonus-pack-scripts-commands-and-bundles
 [sublime-text-2-marked]: https://github.com/jocelynmallon/sublime-text-2-marked

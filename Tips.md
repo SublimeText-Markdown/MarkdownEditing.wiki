@@ -43,6 +43,10 @@ Although MarkdownEditing doesn't include previewing functionality there are many
 
 In the flavor of Marked, but for windows, [Markdown Buddy] is an overlay that you point at a file, and it will show you the formatting of your document as you work.
 
+## Other Markdown-related packges
+
+https://packagecontrol.io/search/markdown
+
 [Markdown Buddy]: http://thinkshui.net/software/markdownbuddy/
 [Marked]: http://markedapp.com/
 [Marked Bonus Pack]: http://support.markedapp.com/kb/how-to-tips-and-tricks/marked-bonus-pack-scripts-commands-and-bundles
